@@ -1,0 +1,1 @@
+add_subdirectory_ifdef(CONFIG_STEPPER_ST_IHM02A1 ihm02a1)

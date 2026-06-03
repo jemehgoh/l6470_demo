@@ -1,0 +1,5 @@
+zephyr_library()
+zephyr_library_include_directories(${CMAKE_CURRENT_SOURCE_DIR})
+
+zephyr_library_sources_ifdef(CONFIG_STEPPER_ST_IHM02A1 ihm02a1.c)
+zephyr_library_sources_ifdef(CONFIG_STEPPER_ST_L6470 l6470_stepper_ctrl.c)

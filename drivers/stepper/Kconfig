@@ -1,0 +1,5 @@
+menu "Custom stepper drivers"
+
+rsource "st/Kconfig"
+
+endmenu

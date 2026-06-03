@@ -1,0 +1,9 @@
+menuconfig STEPPER_ST
+    bool "STMicroelectronics stepper motor drivers"
+    depends on STEPPER
+
+if STEPPER_ST
+
+rsource "ihm02a1/Kconfig"
+
+endif

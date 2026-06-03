@@ -1,0 +1,17 @@
+menuconfig STEPPER_ST_IHM02A1
+    bool "ST X-NUCLEO-IHM02A1 expansion board driver"
+    depends on SPI
+    depends on GPIO
+    help
+      Parent driver for the X-NUCLEO-IHM02A1 expansion board.
+
+if STEPPER_ST_IHM02A1
+
+config STEPPER_ST_L6470
+    bool "ST L6470 stepper motor controller driver"
+    depends on STEPPER_CTRL
+    default y
+    help
+      Child driver for the L6470 controller on the X-NUCLEO-IHM02A1.
+
+endif
